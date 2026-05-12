@@ -29,7 +29,7 @@ If you are uncertain whether Nanitics fits your use case, invoke `/nanitics-fit`
 
 ## Core Principles
 
-**Capability over prescription.** Tell agents what to decide and what criteria to use — never what to decide in each specific case. When an agent produces wrong output, the fix is almost never "add an instruction for this case." Diagnose which layer failed (prompt clarity, tools, context, evaluation, agent type/architecture/model, deterministic code) and fix at that layer. See `.claude/references/diagnostic-ladder.md`.
+**Capability over prescription.** Tell agents what to decide and what criteria to use — never what to decide in each specific case. When an agent produces wrong output, the fix is almost never "add an instruction for this case." Diagnose which domain the failure is rooted in (prompt clarity, tools, context, evaluation, agent strategy, multi-agent coordination, model capability, harness/plumbing, or SDK behaviour) and fix at the root. See `.claude/references/diagnostic-ladder.md`.
 
 **Surface failures, don't mask them.** Never return a default value (empty list, null, zero) to cover up a failure — the caller must know something went wrong. When in doubt between handling and propagating, propagate.
 

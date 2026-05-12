@@ -8,7 +8,7 @@ This starter assumes nothing about your project — it does not generate code, s
 
 - **Skill-driven workflow.** Seven slash commands that take you from "is Nanitics the right tool?" to a shipped feature, one decision at a time.
 - **Live docs, not snapshots.** Skills fetch the canonical Nanitics guides and examples from GitHub and `docs.nanitics.dev` at runtime. Nothing in this overlay restates SDK behaviour — stale docs are worse than no docs.
-- **A diagnostic ladder for misbehaving agents.** When an agent produces wrong output, the default reflex is "tweak the prompt." That is almost always the wrong layer. The `/diagnose` skill walks a seven-rung ladder to find the actual failure layer.
+- **A diagnostic domain map for misbehaving agents.** When an agent produces wrong output, the default reflex is to add a case-specific prompt patch. That is almost always the wrong fix. The `/diagnose` skill walks a domain map of eight failure domains plus a last-resort SDK check, with a symptom-to-domain routing table for triage.
 - **No prescribed stack.** FastAPI, Flask, Django, a CLI, a Lambda, a notebook — Nanitics is a pure library, and this overlay stays out of the way of your runtime choice.
 
 ## Installation
@@ -39,7 +39,7 @@ pip install nanitics
 | `/design` | Walks the architecture decisions in order — agent type, tools, memory, orchestration, multi-agent, HITL, evaluation, observability — and writes a `design.md`. |
 | `/plan` | Refines a `design.md` into a step-by-step implementation plan with per-step acceptance criteria. |
 | `/implement` | Executes the next batch of steps from the implementation plan. |
-| `/diagnose` | Diagnoses why an agent or workflow is misbehaving. Walks the diagnostic ladder before recommending any fix. |
+| `/diagnose` | Diagnoses why an agent or workflow is misbehaving. Walks the diagnostic domain map before recommending any fix. |
 | `/review` | Working-tree review against the coding standards before commit. |
 
 Start with `/nanitics-fit` if you are evaluating, `/design` if you have already decided to build.
