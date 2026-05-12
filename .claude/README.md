@@ -35,7 +35,7 @@ For the project-wide principles and coding standards, see [../CLAUDE.md](../CLAU
 
 | Skill | Agent | What it does |
 |---|---|---|
-| `/diagnose` | diagnostician | Walks the diagnostic ladder to identify why an agent or workflow produced wrong output |
+| `/diagnose` | diagnostician | Walks the diagnostic domain map to identify why an agent or workflow produced wrong output |
 
 ---
 
@@ -110,7 +110,7 @@ For very small features the design can be skipped (state explicitly) and the pla
 ## References
 
 - `references/coding-standards.md` — types, error handling, observability, testing, security, naming.
-- `references/diagnostic-ladder.md` — the seven-rung ladder for misbehaving agents.
+- `references/diagnostic-ladder.md` — the diagnostic domain map for misbehaving agents (eight domains plus an SDK check, with a symptom-to-domain routing table).
 - `references/nanitics-doc-map.md` — which Nanitics guide and example covers which topic, with live URLs.
 
 ## Templates
