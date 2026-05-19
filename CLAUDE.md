@@ -11,7 +11,7 @@ This project is built on the [Nanitics SDK](https://github.com/nanitics/nanitics
 ## What Nanitics is
 
 - A typed, composable Python library for building agentic systems — agent strategies, memory, planning, orchestration, multi-agent coordination, evaluation, human-in-the-loop, observability.
-- An Apache-2.0 dependency. Your team owns the code that consumes it. The public surface is `nanitics.__all__`.
+- An Apache-2.0 dependency. Your team owns the code that consumes it. The public surface is the union of every `nanitics.<subpackage>.__all__` — the package is hierarchical, with no flat re-exports at the top level. See `https://github.com/nanitics/nanitics/blob/main/docs/deprecation-policy.md` for the authoritative list.
 - Trace-first: every agent loop, tool call, and coordination event emits a structured event through an `EventEmitter`. The built-in Observatory turns that into a live debugging surface.
 - Provider-agnostic: ships clients for Anthropic, OpenAI, Mistral, LiteLLM, and any OpenAI-compatible local server.
 
@@ -61,8 +61,8 @@ Full checklist at `.claude/references/coding-standards.md`.
 
 - **Decision guidance** — guides at `https://github.com/nanitics/nanitics/blob/main/docs/guides/<topic>.md`. Index at `.../guides/README.md`. Use raw URLs (`raw.githubusercontent.com`) when fetching from a skill.
 - **Runnable examples** — `https://github.com/nanitics/nanitics/tree/main/examples/`. Index at `.../examples/README.md`. All use `MockLLMClient` and run without API keys.
-- **API reference** — `https://docs.nanitics.dev/nanitics.html` (single HTML bundle, anchor per symbol). Machine-readable index at `https://docs.nanitics.dev/llms.txt`.
-- **Source docstrings** — the authoritative API. Read them in your editor or from the installed package at `.venv/lib/python*/site-packages/nanitics/`. `nanitics.__all__` is the public surface.
+- **API reference** — `https://docs.nanitics.dev/`. The landing page (`nanitics.html`) describes the subpackage layout; per-symbol anchors live on the per-subpackage pages (`nanitics/strategies.html`, `nanitics/memory.html`, `nanitics/composition.html`, and so on). The machine-readable index at `https://docs.nanitics.dev/llms.txt` lists every public symbol with its exact hosted-docs URL — the fastest way to look up where a given symbol is documented.
+- **Source docstrings** — the authoritative API. Read them in your editor or from the installed package at `.venv/lib/python*/site-packages/nanitics/`. The union of every `nanitics.<subpackage>.__all__` is the public surface.
 
 The version of Nanitics in your project is whatever you pinned in `pyproject.toml` / `requirements.txt`. The remote docs track HEAD; if you pin to an older release, the source docstrings on disk are authoritative for behaviour at your pinned version.
 
