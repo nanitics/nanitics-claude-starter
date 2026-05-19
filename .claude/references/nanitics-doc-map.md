@@ -14,8 +14,8 @@ A starting-point index for skills and agents that need to consult the canonical 
 - **Guides (raw, for WebFetch):** `https://raw.githubusercontent.com/nanitics/nanitics/main/docs/guides/<topic>.md`
 - **Examples (browse):** `https://github.com/nanitics/nanitics/tree/main/examples/<theme>/<file>.py`
 - **Examples (raw):** `https://raw.githubusercontent.com/nanitics/nanitics/main/examples/<theme>/<file>.py`
-- **API reference:** `https://docs.nanitics.dev/nanitics.html` (single HTML bundle; anchor per symbol)
-- **Machine-readable doc index:** `https://docs.nanitics.dev/llms.txt`
+- **API reference:** `https://docs.nanitics.dev/`. The landing page (`nanitics.html`) describes the subpackage layout; per-symbol anchors live on the per-subpackage pages — `nanitics/strategies.html`, `nanitics/memory.html`, `nanitics/composition.html`, `nanitics/tracing.html`, `nanitics/errors.html`, `nanitics/hitl.html`, `nanitics/evaluation.html`, `nanitics/planning.html`, `nanitics/context.html`, `nanitics/safety.html`, `nanitics/tools.html`, `nanitics/infrastructure.html`, `nanitics/patterns.html`, `nanitics/specialized.html`.
+- **Machine-readable doc index:** `https://docs.nanitics.dev/llms.txt` — lists every public symbol with its exact hosted-docs URL. Fetch this first when a skill needs to look up where a symbol is documented.
 - **Vision (what Nanitics is and how it evolves):** `https://raw.githubusercontent.com/nanitics/nanitics/main/docs/vision.md`
 
 Note: the docs reflect `main`. If your project pins to an older Nanitics release, the source docstrings inside `.venv/lib/python*/site-packages/nanitics/` are authoritative for that version.
